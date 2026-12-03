@@ -2,6 +2,8 @@
 
 A responsive personal portfolio highlighting my software engineering and applied AI work.
 
+Portfolio: [https://uttamchaudhary.vercel.app/](https://uttamchaudhary.vercel.app/)
+
 ## Featured work
 
 - Smart Attendance — web-based face recognition with liveness detection
